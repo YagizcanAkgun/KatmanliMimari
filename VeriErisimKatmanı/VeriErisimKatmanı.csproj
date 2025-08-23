@@ -44,7 +44,11 @@
     <Compile Include="BaglantiYollari.cs" />
     <Compile Include="IslemSinifi.cs" />
     <Compile Include="Kategori.cs" />
+    <Compile Include="Personeller.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Siparisler.cs" />
+    <Compile Include="Tedarikciler.cs" />
+    <Compile Include="Urun.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -4,3 +4,9 @@ C:\Users\Matrix3_3\source\repos\KatmanliMimari\VeriErisimKatmanı\obj\Debug\Veri
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.csproj.CoreCompileInputs.cache
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.dll
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.pdb
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\bin\Debug\VeriErisimKatmanı.dll
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\bin\Debug\VeriErisimKatmanı.pdb
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.csproj.AssemblyReference.cache
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.csproj.CoreCompileInputs.cache
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.dll
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\VeriErisimKatmanı\obj\Debug\VeriErisimKatmanı.pdb

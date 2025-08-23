@@ -8,3 +8,13 @@ C:\Users\Matrix3_3\source\repos\KatmanliMimari\KatmanliMimari\obj\Debug\Katmanli
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\KatmanliMimari\obj\Debug\Katmanli.CE2DE2A3.Up2Date
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.exe
 C:\Users\Matrix3_3\source\repos\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.pdb
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.exe.config
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.exe
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\bin\Debug\KatmanliMimari.pdb
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\bin\Debug\VeriErisimKatmanı.dll
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\bin\Debug\VeriErisimKatmanı.pdb
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.AssemblyReference.cache
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.CoreCompileInputs.cache
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\obj\Debug\Katmanli.CE2DE2A3.Up2Date
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.exe
+C:\Users\Matrix3_3\Desktop\#\MENUISLEMSELLUYGULAMA\KatmanliMimari\KatmanliMimari\obj\Debug\KatmanliMimari.pdb

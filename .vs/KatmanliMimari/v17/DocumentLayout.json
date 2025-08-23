@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|c:\\users\\matrix3_3\\desktop\\#\\menuislemselluygulama\\katmanlimimari\\verierisimkatman\u0131\\islemsinifi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\islemsinifi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\verierisimkatman\u0131\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\verierisimkatman\u0131\\siparisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\siparisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\verierisimkatman\u0131\\personeller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\personeller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2817429C-912E-423F-B945-3C307AA66406}|KatmanliMimari\\KatmanliMimari.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\katmanlimimari\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2817429C-912E-423F-B945-3C307AA66406}|KatmanliMimari\\KatmanliMimari.csproj|solutionrelative:katmanlimimari\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\verierisimkatman\u0131\\tedarikciler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\tedarikciler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\verierisimkatman\u0131\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7BFFBD-D019-4443-B8A9-420718A4ABDE}|VeriErisimKatman\u0131\\VeriErisimKatman\u0131.csproj|solutionrelative:verierisimkatman\u0131\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Siparisler.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Siparisler.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\Siparisler.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Siparisler.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\Siparisler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:58:55.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Personeller.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Personeller.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\Personeller.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Personeller.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\Personeller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:39:01.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tedarikciler.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Tedarikciler.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\Tedarikciler.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Tedarikciler.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\Tedarikciler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T21:34:04.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Kategori.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Kategori.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\Kategori.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Kategori.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\Kategori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:21:41.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\KatmanliMimari\\Program.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari\\Program.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\KatmanliMimari\\Program.cs",
+              "RelativeToolTip": "KatmanliMimari\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T11:15:04.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Urun.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Urun.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\Urun.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\Urun.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\Urun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:38:10.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IslemSinifi.cs",
+              "DocumentMoniker": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\IslemSinifi.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatman\u0131\\IslemSinifi.cs",
+              "ToolTip": "C:\\Users\\Matrix3_3\\Desktop\\#\\MENUISLEMSELLUYGULAMA\\KatmanliMimari\\VeriErisimKatman\u0131\\IslemSinifi.cs",
+              "RelativeToolTip": "VeriErisimKatman\u0131\\IslemSinifi.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAYCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:37:45.674Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
